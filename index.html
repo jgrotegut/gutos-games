@@ -1,11 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<title>gutos.org</title>
-<meta http-equiv="refresh" content="0; url=https://www.gutos.org/">
-<link rel="canonical" href="https://www.gutos.org/">
-<link rel="icon" type="image/svg+xml" href="images/gutos-favicon.svg">
-</head>
-<body><a href="https://www.gutos.org/">gutos.org</a></body>
+
+   <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Games | gutos.org</title>
+      <meta name="description" content="Original games for mobile and desktop by GUTOS LLC.">
+      <link rel="icon" type="image/svg+xml" href="images/gutos-favicon.svg">
+
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;700&display=swap" rel="stylesheet">
+      <style>
+        :root { color-scheme: light dark; --ink: #050505; --paper: #f4f4f2; --card: #fff; --grey: #dedede; --mid: #6b6b6b; --green: #00de00; }
+        @media (prefers-color-scheme: dark) {
+          :root { --ink: #f4f4f2; --paper: #050505; --card: #141414; --grey: #242424; --mid: #9a9a9a; }
+        }
+        body { font-family: 'Inter', sans-serif; color: var(--ink); background: var(--paper); }
+        a { color: var(--ink); }
+        a:hover { color: var(--mid); }
+        .wrap { max-width: 1040px; margin: 0 auto; padding: 0 1.5rem; }
+        .top { display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 0; }
+        .brand { font-weight: 700; letter-spacing: .02em; text-decoration: none; }
+        .brand span { display: inline-block; width: .75rem; height: .75rem; background: var(--green); margin-right: .5rem; }
+        .hero { padding: 4rem 0 3.5rem; border-bottom: 2px solid var(--ink); }
+        .hero h1 { font-size: clamp(2rem, 5vw, 3.25rem); font-weight: 700; line-height: 1.05; letter-spacing: -.02em; margin: 0 0 1rem; }
+        .hero p { font-size: clamp(1.15rem, 2.4vw, 1.5rem); font-weight: 200; max-width: 34rem; margin: 0; }
+        .label { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--mid); margin: 0 0 1.25rem; }
+        section { padding: 4rem 0; }
+        .card { display: block; height: 100%; background: var(--card); border: 2px solid var(--ink); border-radius: 0; padding: 1.75rem; text-decoration: none; color: var(--ink); }
+        a.card { box-shadow: .375rem .375rem 0 var(--ink); transition: transform .12s, box-shadow .12s; }
+        a.card:hover { transform: translate(-2px, -2px); box-shadow: .5rem .5rem 0 var(--ink); color: var(--ink); }
+        .card h3 { font-weight: 700; font-size: 1.5rem; margin: 0 0 .5rem; }
+        .card p { font-size: 1.05rem; margin: 0 0 1.25rem; }
+        .card .go { font-size: .9rem; font-weight: 700; }
+        .card.muted { background: var(--grey); }
+        .contact a { font-size: 1rem; font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--green); }
+        footer .legal { display: inline-flex; align-items: center; gap: .5rem; }
+        footer .gutos-mark { width: 16px; height: 16px; flex: none; }
+        footer { border-top: 2px solid var(--ink); padding: 1.5rem 0 2.5rem; font-size: .9rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; }
+        .top .section { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--mid); }
+        .game { display: grid; grid-template-columns: 1fr; background: var(--card); border: 2px solid var(--ink); box-shadow: .375rem .375rem 0 var(--ink); }
+        @media (min-width: 768px) { .game { grid-template-columns: 1.1fr 1fr; } }
+        .game img.art { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 1232 / 706; display: block; border-bottom: 2px solid var(--ink); }
+        @media (min-width: 768px) { .game img.art { border-bottom: 0; border-right: 2px solid var(--ink); } }
+        .game .body { padding: 1.75rem; display: flex; flex-direction: column; gap: 1rem; }
+        .game h2 { font-weight: 700; font-size: 1.75rem; margin: 0; }
+        .game p { font-size: 1.05rem; line-height: 1.55; margin: 0; }
+        .game .title { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+        .status { display: inline-flex; align-items: center; gap: .4rem; font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--mid); padding: .2rem .65rem; border: 1px solid var(--mid); border-radius: 999px; }
+        .status::before { content: ""; width: .4rem; height: .4rem; border-radius: 50%; background: var(--green); }
+        .links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 1.25rem; font-size: .9rem; font-weight: 700; }
+        .links a { text-decoration: none; border-bottom: 2px solid var(--green); }
+      </style>
+   </head>
+
+   <body>
+      <div class="wrap">
+        <header class="top">
+          <a class="brand" href="https://www.gutos.org/"><span></span>gutos.org</a>
+          <span class="section">Games</span>
+        </header>
+
+        <div class="hero">
+          <h1>Games</h1>
+          <p>Original games for mobile and desktop.</p>
+        </div>
+
+        <section>
+          <article class="game">
+            <img class="art" src="riftrogue/images/rift-rogue-key-art.jpg" alt="Rift Rogue: the Rogue in a space helmet facing a violet rift in time" width="1232" height="706">
+            <div class="body">
+              <div class="title">
+                <h2>Rift Rogue</h2>
+                <span class="status">Coming soon</span>
+              </div>
+              <p>A top-down action game. Your time pod has crash-landed in the Rift Nexus, tearing rifts open across time. Explore 18 eras, from Pharaoh&rsquo;s Vault to the Comet Garden, and gather what you need to repair the pod. Each era grows and gets harder every time you return.</p>
+              <div class="links">
+                <a href="riftrogue/privacy/">Privacy policy</a>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <footer>
+          <span class="legal"><svg class="gutos-mark" viewBox="12 12 40 40" aria-hidden="true" focusable="false"><path d="M22.667 52H17.333V49.333H22.667V52ZM28 52H25.333V49.333H28V52ZM52 44H46.667V46.667H44V52H41.333V41.333H52V44ZM52 49.333H49.333V52H46.667V46.667H52V49.333ZM49.333 17.333H41.333V20H38.667V22.667H36V28H33.333V30.667H30.667V33.333H28V36H22.667V38.667H20V41.333H17.333V49.333H14.667V38.667H17.333V36H20V33.333H25.333V30.667H28V28H30.667V25.333H33.333V20H36V17.333H38.667V14.667H49.333V17.333ZM25.333 49.333H22.667V46.667H25.333V49.333ZM30.667 49.333H28V46.667H30.667V49.333ZM38.667 30.667H41.333V33.333H38.667V36H41.333V33.333H46.667V36H49.333V38.667H41.333V41.333H38.667V49.333H36V46.667H33.333V41.333H36V38.667H33.333V41.333H30.667V38.667H28V36H30.667V33.333H33.333V36H36V33.333H33.333V30.667H36V28H38.667V30.667ZM28 46.667H25.333V44H28V46.667ZM30.667 44H28V41.333H30.667V44ZM25.333 30.667H20V25.333H25.333V30.667ZM44 30.667H41.333V28H44V30.667ZM49.333 30.667H46.667V28H49.333V30.667ZM46.667 28H44V25.333H46.667V28ZM52 28H49.333V25.333H52V28ZM17.333 25.333H12V22.667H17.333V25.333ZM30.667 25.333H25.333V20H30.667V25.333ZM49.333 25.333H46.667V22.667H49.333V25.333ZM52 22.667H49.333V17.333H52V22.667ZM25.333 17.333H22.667V12H25.333V17.333Z" fill="currentColor"/></svg>&copy; 2026 GUTOS LLC</span>
+        </footer>
+      </div>
+   </body>
 </html>
