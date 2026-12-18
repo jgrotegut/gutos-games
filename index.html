@@ -18,8 +18,8 @@
         h1, h2, .status { font-family: "Rift Caps", Inter, sans-serif; }
         .wrap { max-width: 1040px; margin: 0 auto; padding: 0 1.5rem; }
         .hero { background: url(images/games-sky.png) center bottom / 1920px 360px no-repeat; image-rendering: pixelated; border-bottom: 3px solid var(--line); }
-        .hero .wrap { min-height: 360px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
-        .hero p { font-size: 1.15rem; margin: 0; text-wrap: balance; }
+        .hero .wrap { --b: 5px; min-height: 360px; padding-bottom: calc(var(--b) * 3); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        .hero p { font-size: calc(var(--b) * 2.56); margin: 0; white-space: nowrap; }  /* as wide as the mark above it */
         @media (max-width: 767px) { .hero { background-size: 1280px 240px; } }
         .games { display: grid; gap: 1.75rem; padding: 3.5rem 0; }
         @media (min-width: 768px) { .games { grid-template-columns: 1fr 1fr; } }
@@ -37,11 +37,11 @@
         footer .wrap { display: flex; align-items: center; gap: .5rem; padding-top: 1.5rem; padding-bottom: 2.5rem; font-size: .9rem; color: var(--sub); }
         footer .gutos-mark { width: 16px; height: 16px; flex: none; }
         /* GUTOS lockup in the case cover's proportions; --b is one pixel block of the lettering */
-        .hero h1 { --b: 5px; display: flex; justify-content: center; align-items: center; gap: calc(var(--b) * 3); font-size: calc(var(--b) * 10); font-weight: 400; line-height: 1; margin: 0 0 1.25rem; }
+        .hero h1 { display: flex; justify-content: center; align-items: center; gap: calc(var(--b) * 3); font-size: calc(var(--b) * 10); font-weight: 400; line-height: 1; margin: 0 0 calc(var(--b) * 2); }
         .hero h1 span { margin-right: calc(var(--b) * -2); }
         .hero h1 .logo { width: calc(var(--b) * 11.3); height: calc(var(--b) * 11.3); flex: none; }
-        @media (min-width: 360px) { .hero h1 { --b: 6px; } }
-        @media (min-width: 768px) { .hero h1 { --b: 8px; } }
+        @media (min-width: 360px) { .hero .wrap { --b: 6px; } }
+        @media (min-width: 768px) { .hero .wrap { --b: 8px; } }
       </style>
    </head>
 
