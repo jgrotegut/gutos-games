@@ -19,10 +19,6 @@
         .wrap { max-width: 1040px; margin: 0 auto; padding: 0 1.5rem; }
         .hero { background: url(images/games-sky.png) center bottom / 1920px 360px no-repeat; image-rendering: pixelated; border-bottom: 3px solid var(--line); }
         .hero .wrap { min-height: 360px; padding-top: 4rem; padding-bottom: 6.5rem; text-align: center; }
-        .hero .logo { width: 80px; height: 80px; display: block; margin: 0 auto 1.25rem; }
-        .hero h1 { font-size: 30px; font-weight: 400; line-height: 1.2; margin: 0 0 1rem; }
-        @media (min-width: 360px) { .hero h1 { font-size: 40px; } }
-        @media (min-width: 768px) { .hero h1 { font-size: 60px; } }
         .hero p { font-size: 1.15rem; margin: 0; text-wrap: balance; }
         @media (max-width: 767px) { .hero { background-size: 1280px 240px; } }
         .games { display: grid; gap: 1.75rem; padding: 3.5rem 0; }
@@ -40,14 +36,20 @@
         footer { border-top: 3px solid var(--line); }
         footer .wrap { display: flex; align-items: center; gap: .5rem; padding-top: 1.5rem; padding-bottom: 2.5rem; font-size: .9rem; color: var(--sub); }
         footer .gutos-mark { width: 16px; height: 16px; flex: none; }
+        /* GUTOS lockup in the case cover's proportions; --b is one pixel block of the lettering */
+        .hero h1 { --b: 5px; display: flex; justify-content: center; align-items: center; gap: calc(var(--b) * 3); font-size: calc(var(--b) * 10); font-weight: 400; line-height: 1; margin: 0 0 1.25rem; }
+        .hero h1 span { margin-right: calc(var(--b) * -2); }
+        .hero h1 .logo { width: calc(var(--b) * 11.3); height: calc(var(--b) * 11.3); flex: none; }
+        @media (min-width: 360px) { .hero h1 { --b: 6px; } }
+        @media (min-width: 768px) { .hero h1 { --b: 8px; } .hero .wrap { padding-top: 5.5rem; } }
       </style>
    </head>
 
    <body>
       <header class="hero">
         <div class="wrap">
-          <svg class="logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 9 91 50 50 91 9 50Z" fill="none" stroke="#faf6ff" stroke-width="11"/><path d="M50 29 71 50 50 71 29 50Z" fill="#e04cff"/></svg>
-          <h1>GUTOS Games</h1>
+          
+          <h1 aria-label="GUTOS Games"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 9 91 50 50 91 9 50Z" fill="none" stroke="#faf6ff" stroke-width="11"/><path d="M50 29 71 50 50 71 29 50Z" fill="#e04cff"/></svg><span>GUTOS</span></h1>
           <p>Original games for mobile and desktop.</p>
         </div>
       </header>
