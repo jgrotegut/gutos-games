@@ -1,11 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<title>gutos.org</title>
-<meta http-equiv="refresh" content="0; url=https://www.gutos.org/">
-<link rel="canonical" href="https://www.gutos.org/">
-<link rel="icon" type="image/svg+xml" href="images/gutos-favicon.svg">
-</head>
-<body><a href="https://www.gutos.org/">gutos.org</a></body>
+
+   <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>GUTOS Games</title>
+      <meta name="description" content="Original games for mobile and desktop by GUTOS LLC: Rift Rogue, coming early 2027, and Road Rogue, coming late 2027.">
+      <meta name="theme-color" content="#0b0b1a">
+      <link rel="icon" type="image/svg+xml" href="images/games-favicon.svg">
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+      <style>
+        /* Rift Caps: GUTOS's own pixel font from Rift Rogue. 10 px of type = 1 px blocks, so sizes stay in tens. */
+        @font-face { font-family: "Rift Caps"; src: url(fonts/rift-caps.ttf) format("truetype"); font-display: swap; }
+        :root { color-scheme: dark; --bg: #0b0b1a; --card: #16152b; --line: #34325a; --text: #e8e6f4; --sub: #aba8c8; --rift: #b98cf5; --road: #ff9d4d; }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+        h1, h2, .status { font-family: "Rift Caps", Inter, sans-serif; }
+        .wrap { max-width: 1040px; margin: 0 auto; padding: 0 1.5rem; }
+        .hero { background: url(images/games-sky.png) center bottom / 1920px 360px repeat-x; image-rendering: pixelated; border-bottom: 3px solid var(--line); }
+        .hero .wrap { --b: 5px; min-height: 360px; padding-bottom: calc(var(--b) * 3); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+        .hero p { font-size: calc(var(--b) * 2.56); margin: 0; white-space: nowrap; }  /* as wide as the mark above it */
+        .games { display: grid; gap: 1.75rem; padding: 3.5rem 0; }
+        @media (min-width: 768px) { .games { grid-template-columns: 1fr 1fr; } }
+        .game { display: flex; flex-direction: column; background: var(--card); border: 3px solid var(--line); border-top: 6px solid var(--accent); }
+        .rift { --accent: var(--rift); }
+        .road { --accent: var(--road); }
+        .game .art { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+        .game .body { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: .9rem; padding: 1.5rem; }
+        .game h2 { font-size: 30px; font-weight: 400; line-height: 1.2; margin: 0; }
+        .status { font-size: 20px; font-weight: 400; line-height: 1.4; margin: 0; color: var(--accent); }
+        .game p.about { font-size: 1.05rem; line-height: 1.55; margin: 0; }
+        .game a { margin-top: auto; padding-top: .35rem; font-size: .9rem; color: var(--sub); text-underline-offset: .25em; }
+        .game a:hover { color: var(--text); }
+        footer { border-top: 3px solid var(--line); }
+        footer .wrap { display: flex; align-items: center; gap: .5rem; padding-top: 1.5rem; padding-bottom: 2.5rem; font-size: .9rem; color: var(--sub); }
+        footer .gutos-mark { width: 16px; height: 16px; flex: none; }
+        /* GUTOS lockup in the case cover's proportions; --b is one pixel block of the lettering */
+        .hero h1 { display: flex; justify-content: center; align-items: center; gap: calc(var(--b) * 3); font-size: calc(var(--b) * 10); font-weight: 400; line-height: 1; margin: 0 0 calc(var(--b) * 2); }
+        .hero h1 span { margin-right: calc(var(--b) * -2); }
+        .hero h1 .logo { width: calc(var(--b) * 11.3); height: calc(var(--b) * 11.3); flex: none; }
+        @media (min-width: 360px) { .hero .wrap { --b: 6px; } }
+        @media (min-width: 768px) { .hero .wrap { --b: 8px; } }
+      </style>
+   </head>
+
+   <body>
+      <header class="hero">
+        <div class="wrap">
+          
+          <h1 aria-label="GUTOS Games"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M50 9 91 50 50 91 9 50Z" fill="none" stroke="#faf6ff" stroke-width="11"/><path d="M50 29 71 50 50 71 29 50Z" fill="#e04cff"/></svg><span>GUTOS</span></h1>
+          <p>Original games for mobile and desktop.</p>
+        </div>
+      </header>
+
+      <main class="wrap">
+        <div class="games">
+          <article class="game rift">
+            <img class="art" src="riftrogue/images/rift-rogue-title.png" alt="Rift Rogue title over the Nexus, with the Rogue on a floating island" width="1440" height="810">
+            <div class="body">
+              <h2>Rift Rogue</h2>
+              <p class="status">Coming early 2027</p>
+              <p class="about">A top-down action game. Crash-landed in the Rift Nexus, explore across time to find what you need to repair your pod.</p>
+              <a href="riftrogue/privacy/">Privacy policy</a>
+            </div>
+          </article>
+          <article class="game road">
+            <img class="art" src="roadrogue/images/road-rogue-title.png" alt="Road Rogue title over a dark road running to a city skyline at sunset" width="1440" height="810">
+            <div class="body">
+              <h2>Road Rogue</h2>
+              <p class="status">Coming late 2027</p>
+              <p class="about">A driving shooter, and the second entry in the Rogue saga. Outrun the enemies in your stolen transformable vehicle.</p>
+            </div>
+          </article>
+        </div>
+      </main>
+
+      <footer>
+        <div class="wrap"><svg class="gutos-mark" viewBox="12 12 40 40" aria-hidden="true" focusable="false"><path d="M22.667 52H17.333V49.333H22.667V52ZM28 52H25.333V49.333H28V52ZM52 44H46.667V46.667H44V52H41.333V41.333H52V44ZM52 49.333H49.333V52H46.667V46.667H52V49.333ZM49.333 17.333H41.333V20H38.667V22.667H36V28H33.333V30.667H30.667V33.333H28V36H22.667V38.667H20V41.333H17.333V49.333H14.667V38.667H17.333V36H20V33.333H25.333V30.667H28V28H30.667V25.333H33.333V20H36V17.333H38.667V14.667H49.333V17.333ZM25.333 49.333H22.667V46.667H25.333V49.333ZM30.667 49.333H28V46.667H30.667V49.333ZM38.667 30.667H41.333V33.333H38.667V36H41.333V33.333H46.667V36H49.333V38.667H41.333V41.333H38.667V49.333H36V46.667H33.333V41.333H36V38.667H33.333V41.333H30.667V38.667H28V36H30.667V33.333H33.333V36H36V33.333H33.333V30.667H36V28H38.667V30.667ZM28 46.667H25.333V44H28V46.667ZM30.667 44H28V41.333H30.667V44ZM25.333 30.667H20V25.333H25.333V30.667ZM44 30.667H41.333V28H44V30.667ZM49.333 30.667H46.667V28H49.333V30.667ZM46.667 28H44V25.333H46.667V28ZM52 28H49.333V25.333H52V28ZM17.333 25.333H12V22.667H17.333V25.333ZM30.667 25.333H25.333V20H30.667V25.333ZM49.333 25.333H46.667V22.667H49.333V25.333ZM52 22.667H49.333V17.333H52V22.667ZM25.333 17.333H22.667V12H25.333V17.333Z" fill="currentColor"/></svg><span>&copy; 2026 GUTOS LLC</span></div>
+      </footer>
+   </body>
 </html>
