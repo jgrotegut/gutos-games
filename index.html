@@ -8,17 +8,21 @@
       <meta name="description" content="Original games for mobile and desktop by GUTOS LLC: Rift Rogue, coming early 2027, and Road Rogue, coming 2027.">
       <meta name="theme-color" content="#0b0b1a">
       <link rel="icon" type="image/svg+xml" href="images/gutos-favicon.svg">
-      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
       <style>
+        /* Rift Caps: GUTOS's own pixel font from Rift Rogue. 10 px of type = 1 px blocks, so sizes stay in tens. */
+        @font-face { font-family: "Rift Caps"; src: url(fonts/rift-caps.ttf) format("truetype"); font-display: swap; }
         :root { color-scheme: dark; --bg: #0b0b1a; --card: #16152b; --line: #34325a; --text: #e8e6f4; --sub: #aba8c8; --rift: #b98cf5; --road: #ff9d4d; }
         * { box-sizing: border-box; }
         body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
-        h1, h2, .status { font-family: "Press Start 2P", Inter, sans-serif; }
+        h1, h2, .status { font-family: "Rift Caps", Inter, sans-serif; }
         .wrap { max-width: 1040px; margin: 0 auto; padding: 0 1.5rem; }
         .hero { background: url(images/games-sky.png) center bottom / 1920px 360px no-repeat; image-rendering: pixelated; border-bottom: 3px solid var(--line); }
         .hero .wrap { min-height: 360px; padding-top: 4rem; padding-bottom: 6.5rem; text-align: center; }
         .hero .logo { width: 80px; height: 80px; display: block; margin: 0 auto 1.25rem; }
-        .hero h1 { font-size: clamp(1.5rem, 7.4vw, 3rem); font-weight: 400; line-height: 1.2; margin: 0 0 1rem; }
+        .hero h1 { font-size: 30px; font-weight: 400; line-height: 1.2; margin: 0 0 1rem; }
+        @media (min-width: 360px) { .hero h1 { font-size: 40px; } }
+        @media (min-width: 768px) { .hero h1 { font-size: 60px; } }
         .hero p { font-size: 1.15rem; margin: 0; text-wrap: balance; }
         @media (max-width: 767px) { .hero { background-size: 1280px 240px; } }
         .games { display: grid; gap: 1.75rem; padding: 3.5rem 0; }
@@ -28,8 +32,8 @@
         .road { --accent: var(--road); }
         .game .art { width: 100%; height: auto; aspect-ratio: 1232 / 706; object-fit: cover; display: block; }
         .game .body { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: .9rem; padding: 1.5rem; }
-        .game h2 { font-size: 1.5rem; font-weight: 400; line-height: 1.2; margin: 0; }
-        .status { font-size: .8rem; font-weight: 400; line-height: 1.4; margin: 0; color: var(--accent); }
+        .game h2 { font-size: 30px; font-weight: 400; line-height: 1.2; margin: 0; }
+        .status { font-size: 20px; font-weight: 400; line-height: 1.4; margin: 0; color: var(--accent); }
         .game p.about { font-size: 1.05rem; line-height: 1.55; margin: 0; }
         .game a { margin-top: auto; padding-top: .35rem; font-size: .9rem; color: var(--sub); text-underline-offset: .25em; }
         .game a:hover { color: var(--text); }
